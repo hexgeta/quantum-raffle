@@ -22,6 +22,13 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
+      <head>
+        <script
+          defer
+          data-domain="analytics.quantumraffle.ai"
+          src="https://analytics.hexgeta.com/script.js"
+        />
+      </head>
       <body className={`${jura.className} bg-black`}>
         <Provider>
           <NavBar />
